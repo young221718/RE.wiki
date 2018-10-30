@@ -6,7 +6,7 @@ Welcome to the R;E wiki!
 
 ## What is R;E?
 
-R;E is electronic timecapsule. It will keep your memory safely for a long time.
+R;E is electronic time capsule. 
 
 
 Store your precious memory(picture, voice) in R;E with your friend!
@@ -19,6 +19,17 @@ But after a certain amount of time and all of group members are rejoin same chat
 
 
 Even if you are far away from your friends, You can 'R;E'member happy moment together in the same chat room.
+
+## Key feature
+
+- Time capsule
+
+- File sharing in Group
+
+- Security 
+
+- Notification
+
 
 ## How to use
 
@@ -69,7 +80,19 @@ And each room have own FIN-number. Host can invite other user thorugh FIN-number
 
 ![UI3](https://postfiles.pstatic.net/MjAxODEwMzFfMzgg/MDAxNTQwOTEyNjQxNTY1.XrAI0FInLiCjj8ap1ww_aCfvLVXTKs-nxtq_1VJGmk0g.izpNBcYj3eOczAJwyaqIq4Wo2he1wSZ42eP3tCaL6gwg.PNG.dream4gstar/UI5.PNG?type=w773)
 
+If want a join the Room, enter the Fin-number that received by host. And click 'Entrance' Button
+
 
 #### Add file in R
+
+we provide 'Drag N Drop' function. just drag file and drop on image of egg.
+then File add on list that bottom of egg.
+
+(each group member only can add restricted number of file)
+
+#### Opening time capsule
+
+After time out, server send e-mail message to every Group member.
+And if if all of group member rejoin the Room, time capsule is open
 
 
