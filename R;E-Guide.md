@@ -56,8 +56,19 @@ Before Creating Room, Host must setting the room and timecapsule(R)'s imformatio
 
 *'보안질문' is security question. it used for room password with FIN-number when other user joining this room.
 
+![UI2-3](https://postfiles.pstatic.net/MjAxODEwMzFfMTQ2/MDAxNTQwOTEyMDIzMDg0.Oi665BEaQ8lf1en2j-lM0h9IjCRBpL_ti74SUFjZE9Yg.Jq1waQbNDPLs16vkR0aOf0SUa2SlyE1kZIDbTD6C1jIg.PNG.dream4gstar/UI4.PNG?type=w773)
+
+After all step, Host can create Room and connect to Room.
+whitefield is used for chat
+And each room have own FIN-number. Host can invite other user thorugh FIN-number.
+
+
+
 
 #### Join the Room
+
+![UI3](https://postfiles.pstatic.net/MjAxODEwMzFfMzgg/MDAxNTQwOTEyNjQxNTY1.XrAI0FInLiCjj8ap1ww_aCfvLVXTKs-nxtq_1VJGmk0g.izpNBcYj3eOczAJwyaqIq4Wo2he1wSZ42eP3tCaL6gwg.PNG.dream4gstar/UI5.PNG?type=w773)
+
 
 #### Add file in R
 
