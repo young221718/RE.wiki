@@ -22,3 +22,7 @@ Even if you are far away from your friends, You can 'R;E'member happy moment tog
 
 ## How to use
 
+1. Enter the main server
+2. Create Room
+3. join the Room
+4. add file in 'R'
