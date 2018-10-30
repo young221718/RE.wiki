@@ -26,3 +26,39 @@ Even if you are far away from your friends, You can 'R;E'member happy moment tog
 2. Create Room
 3. join the Room
 4. add file in 'R'
+
+#### Enter the main server
+
+![UI1](https://postfiles.pstatic.net/MjAxODEwMzBfNCAg/MDAxNTQwOTA4MTI2NTUy.tz8SWBHd99dxnmgXi11MnTYMUUlFUd1Mk4w3dZ33Jjgg.Ut0Fm_4d5FjhgMkMFNmuzGAmy3CnnehmcJF9qqEr_ZIg.PNG.dream4gstar/image_289071121540908106190.png?type=w773)
+
+(image of prototype R;E)
+
+First, user must enter the Name and E-mail address.
+
+Name is use for identifier and E-mail is use for R(timecapsule)'s timeout notification.
+
+
+![UI1-2](https://postfiles.pstatic.net/MjAxODEwMzBfMTcx/MDAxNTQwOTA4MTM3MjQz.6LURgKz7Lb0DTfqkKZl7K75gVA_T_r2SDmHzWS1Z7jAg.65fQBy1LgvcR50bJ5Vz7gE5qSNxXQotknFylQeRuKTgg.PNG.dream4gstar/image_8501816961540908106191.png?type=w773)
+
+This is main interface. In this interface, user can choose the way to enter the room
+
+
+
+#### Create Room
+
+![UI2](https://postfiles.pstatic.net/MjAxODEwMzBfMTIz/MDAxNTQwOTEwMzcwMjU3.iTkK1UrhKfZMe_iOTeu2mIq978cyrA4hlenbpHmAP4Qg.6YC7fFD-IJg79gZXcVAqbD2_HtCigJN6Pe-spAQpMPsg.PNG.dream4gstar/UI1-2.PNG?type=w773)
+
+If user click the 'Room' button, user can create the room as a 'Group Host'
+
+![UI2-2](https://postfiles.pstatic.net/MjAxODEwMzBfMTU0/MDAxNTQwOTEwNzA0MDY2.ueOzIsvoRSSybISFt0C36hgg_wKKkTwb9WlIZVIImqUg.Zdav5vpMLPPVcQ9skv32hXrB94vtgsLbIFkFdmGdS3Ug.PNG.dream4gstar/image_7128483811540910667568.png?type=w773)
+
+Before Creating Room, Host must setting the room and timecapsule(R)'s imformation represent other user.
+
+*'보안질문' is security question. it used for room password with FIN-number when other user joining this room.
+
+
+#### Join the Room
+
+#### Add file in R
+
+
