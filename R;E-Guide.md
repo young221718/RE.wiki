@@ -18,7 +18,7 @@ Files are can't access until the set time has passed.
 But after a certain amount of time and all of group members are rejoin same chat room, The egg(time capsule) is open.
 
 
-Even if you are far away from your friends, You can remember happy moment together in the same chat room.
+Even if you are far away from your friends, You can 'R;E'member happy moment together in the same chat room.
 
 ## How to use
 
