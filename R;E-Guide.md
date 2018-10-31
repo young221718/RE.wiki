@@ -12,7 +12,7 @@ R;E is electronic time capsule.
 Store your precious memory(picture, voice) in R;E with your friend!
 
 
-Files are can't access until the set time has passed.
+Files can't access until the set time has passed.
 
 
 But after a certain amount of time and all of group members are rejoin same chat room, The egg(time capsule) is open.
