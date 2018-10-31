@@ -71,7 +71,7 @@ Before Creating Room, Host must set the room and timecapsule(R)'s imformation re
 
 After all step, Host can create Room and connect to Room.
 White textfield is used for chat
-And each room have own FIN-number. Host can invite other user through FIN-number.
+And each room have own FIN-number. Host can invite other user through PIN-number.
 
 
 
@@ -80,7 +80,7 @@ And each room have own FIN-number. Host can invite other user through FIN-number
 
 ![UI3](https://postfiles.pstatic.net/MjAxODEwMzFfMzgg/MDAxNTQwOTEyNjQxNTY1.XrAI0FInLiCjj8ap1ww_aCfvLVXTKs-nxtq_1VJGmk0g.izpNBcYj3eOczAJwyaqIq4Wo2he1wSZ42eP3tCaL6gwg.PNG.dream4gstar/UI5.PNG?type=w773)
 
-If want a join the Room, enter the Fin-number that received by host. And click 'Entrance' Button
+If want a join the Room, enter the PIN-number that received by host. And click 'Entrance' Button
 
 
 #### Add file in R
