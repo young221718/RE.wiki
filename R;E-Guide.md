@@ -93,6 +93,6 @@ then File add on list that bottom of egg.
 #### Opening time capsule
 
 After time out, server send e-mail message to every Group member.
-And if if all of group member rejoin the Room, time capsule is open
+And if all of group member rejoin the Room, time capsule is open
 
 
