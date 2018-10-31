@@ -46,7 +46,7 @@ Even if you are far away from your friends, You can 'R;E'member happy moment tog
 
 First, user must enter the Name and E-mail address.
 
-Name is use for identifier and E-mail is use for R(timecapsule)'s timeout notification.
+Name is used for identifier and E-mail is used for R(timecapsule)'s timeout notification.
 
 
 ![UI1-2](https://postfiles.pstatic.net/MjAxODEwMzBfMTcx/MDAxNTQwOTA4MTM3MjQz.6LURgKz7Lb0DTfqkKZl7K75gVA_T_r2SDmHzWS1Z7jAg.65fQBy1LgvcR50bJ5Vz7gE5qSNxXQotknFylQeRuKTgg.PNG.dream4gstar/image_8501816961540908106191.png?type=w773)
@@ -63,15 +63,15 @@ If user click the 'Room' button, user can create the room as a 'Group Host'
 
 ![UI2-2](https://postfiles.pstatic.net/MjAxODEwMzBfMTU0/MDAxNTQwOTEwNzA0MDY2.ueOzIsvoRSSybISFt0C36hgg_wKKkTwb9WlIZVIImqUg.Zdav5vpMLPPVcQ9skv32hXrB94vtgsLbIFkFdmGdS3Ug.PNG.dream4gstar/image_7128483811540910667568.png?type=w773)
 
-Before Creating Room, Host must setting the room and timecapsule(R)'s imformation represent other user.
+Before Creating Room, Host must set the room and timecapsule(R)'s imformation represent other user.
 
-*'보안질문' is security question. it used for room password with FIN-number when other user joining this room.
+*'보안질문' is security question. it used for room password with FIN-number when other user join this room.
 
 ![UI2-3](https://postfiles.pstatic.net/MjAxODEwMzFfMTQ2/MDAxNTQwOTEyMDIzMDg0.Oi665BEaQ8lf1en2j-lM0h9IjCRBpL_ti74SUFjZE9Yg.Jq1waQbNDPLs16vkR0aOf0SUa2SlyE1kZIDbTD6C1jIg.PNG.dream4gstar/UI4.PNG?type=w773)
 
 After all step, Host can create Room and connect to Room.
-whitefield is used for chat
-And each room have own FIN-number. Host can invite other user thorugh FIN-number.
+White textfield is used for chat
+And each room have own FIN-number. Host can invite other user through FIN-number.
 
 
 
@@ -92,7 +92,7 @@ then File add on list that bottom of egg.
 
 #### Opening time capsule
 
-After time out, server send e-mail message to every Group member.
+After time out, server send e-mail message to every group member.
 And if all of group member rejoin the Room, time capsule is open
 
 
