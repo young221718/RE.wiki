@@ -3,7 +3,7 @@
 - ~ 10/11 Prepare First Proposal
 - ~ 10/19 Meeting with TA, Make Protocol, GUI
 - ~ 10/29 Combine Protocol, GUI
-- ~ 11/8 connect chat room
+- ~ 11/8 Connect chat room
 - ~ 11/18 File transfer, File download, 'join room UI'
 - ~ 11/25 additional function, debugging
 
@@ -23,6 +23,6 @@ Role : Main interface, Design, Drag N Drop function, chat room
 
 Role : File transfer, File Grouping
 
-201735892 최찬영 young221718@gmail.com
+-201735892 최찬영 young221718@gmail.com
 
 Role : Socket connect, chat room, Login
