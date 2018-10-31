@@ -80,7 +80,7 @@ And each room have own FIN-number. Host can invite other user through PIN-number
 
 ![UI3](https://postfiles.pstatic.net/MjAxODEwMzFfMzgg/MDAxNTQwOTEyNjQxNTY1.XrAI0FInLiCjj8ap1ww_aCfvLVXTKs-nxtq_1VJGmk0g.izpNBcYj3eOczAJwyaqIq4Wo2he1wSZ42eP3tCaL6gwg.PNG.dream4gstar/UI5.PNG?type=w773)
 
-If want a join the Room, enter the PIN-number that received by host. And click 'Entrance' Button
+If user want a join the Room, enter the PIN-number that received by host. And click 'Entrance' Button
 
 
 #### Add file in R
