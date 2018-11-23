@@ -6,6 +6,7 @@
 - ~ 11/8 Connect chat room
 - ~ 11/18 File transfer, File download, 'join room UI'
 - ~ 11/25 additional function, debugging
+- ~ 12/10 Final
 
 ## Member Introduce
 
