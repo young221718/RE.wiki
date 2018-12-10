@@ -31,7 +31,7 @@ When the above information is entered, the room is given a pin number.
 
 Enter the pin number given.
 
-![pin](https://postfiles.pstatic.net/MjAxODEyMTBfMTkx/MDAxNTQ0NDUwNTk5MDk2.Tch3NX7ByRpDAwzcuS0oeJAazPf1Oi3H-yf3yl3igt4g.OK7jPNHe8IjJuXHGC95tppB0-2mX9SWoR9-JMwZUEdcg.PNG.sg51230/image.png?type=w773)
+![pin](https://postfiles.pstatic.net/MjAxODEyMTBfMjk0/MDAxNTQ0NDUwMjQ0NjMw.mCGpAgrqo9Qwrq6Kc8eNoUEC91PvaUtyY7qxLZi6k3sg.Kczji6fl4SnfOXp6intufYIJW4iPoCpn9eHHcXz2jBEg.PNG.sg51230/Pin.png?type=w773)
 
 Enter the correct answer to the security question.
 
