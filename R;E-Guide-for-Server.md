@@ -32,6 +32,8 @@ Import the RE_DB.sql.
 
 Set the .jar file to buildpath in R;E.
 
+![db](https://blogfiles.pstatic.net/MjAxODEyMTBfNzAg/MDAxNTQ0NDUxMTg5MTc1.l5XQOWftXAb3jReNCDK0tOF0Oz5N90be61PXp6CqHs8g.m8_2xP3T9kalAMk-k6SnUwBB3930dfCb68jr6VlPr6Yg.PNG.sg51230/db.PNG)
+
 BUT C:\\ cannot be stored directly below!
 
 ### Mail Server
@@ -40,7 +42,9 @@ The server that sends mail to users.
 
 Import the mail.jar to buildpath in R;E.
 
-Set your ID and password.
+![mail](https://blogfiles.pstatic.net/MjAxODEyMTBfMjE2/MDAxNTQ0NDUxMTgyMjI5.65P3d-ADEzTTFX8uH8t_nf60Qu85hFUEeq_XGP-_bfIg.1Gcn-oM_jj_NykVaHvNU9TrqtKcopzd4ebT_5fUB4jEg.PNG.sg51230/mail.PNG)
+
+Modify your ID and password.
 
 BUT C:\\ cannot be stored directly below!
 
