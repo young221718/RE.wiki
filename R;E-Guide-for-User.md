@@ -72,3 +72,9 @@ When the set time is reached, the time capsule is opened via mail.
 The saved files are shown.
 
 ![aa](https://blogfiles.pstatic.net/MjAxODEyMTBfNTIg/MDAxNTQ0NDUxODQwOTE3.2C3m156Uk_3rLxckLByha0WlDLV4oFHG803EprCgw6cg.LlFpuxpQuwTVyUP7xCNQFwvPYaDAKXKYpp3J60nbsTAg.PNG.sg51230/file.PNG)
+
+## 8. Download
+
+User can save files on my computer.
+
+![down]( can save files on my computer.)
