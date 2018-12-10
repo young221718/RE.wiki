@@ -28,14 +28,16 @@ If you are far away from your loved people and through RE, you can recall happpy
 
 ## Key feature
 
-#- Time capsule
+- Time capsule
 
   : R;E is an electronic time capsule that keeps users' memories safe up to a fixed data.
 
 - File sharing in Group
+
   : Each group can store and share various types of contents such as photos, mp3s and videos.
 
 - Notification through Mail
+
   : When the date is specified 
 
 ## How to use
