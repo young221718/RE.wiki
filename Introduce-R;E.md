@@ -6,19 +6,25 @@ Welcome to the R;E wiki!
 
 ## What is R;E?
 
-R;E is electronic time capsule. 
+R;E is electronic time capsule that combines sensibility and IT technology that keeps users memories.
 
 
-Store your precious memory(picture, voice) in R;E with your friend!
+User can keep memories of family, friends, and my own.
 
 
-Files can't access until the set time has passed.
+The stored memory contents are stored in RE and the tine capsule will not open until the user-specified time.
 
 
-But after a certain amount of time and all of group members are rejoin same chat room, The egg(time capsule) is open.
+The time capsules for each group are divided into security questions that share memories and assigned pin numbers.
 
 
-Even if you are far away from your friends, You can 'R;E'member happy moment together in the same chat room.
+This is also used when re-entry is opened by the time capsule.
+
+
+RE is based on cloud services to enjoy memories anytime and anywhere.
+
+
+If you are far away from your loved people and through RE, you can recall happpy memories together.
 
 ## Key feature
 
