@@ -1,4 +1,4 @@
-Welcome to the R;E wiki!
+![](https://post-phinf.pstatic.net/20150501_280/kwonsunghoho_1430443520813Jyd0K_PNG/mug_obj_201505011025212826.png?type=w1080)Welcome to the R;E wiki!
 
 
 ![titleimg](https://postfiles.pstatic.net//MjAxODEwMzBfMzQg/MDAxNTQwOTA2MTE1OTYz.n1BZO8y3YunepJ3SpXWMRUhEkCgFtdl1SVtpleHPUxUg.0GamMEpY8tDtY50Nu5ps5pWU8PLSAb8J_OSCqASg4t0g.JPEG.dream4gstar/%ED%83%80%EC%9E%84%EC%BA%A1%EC%8A%90_RE.jpg?type=w773)
@@ -59,11 +59,12 @@ If you are far away from your loved people and through RE, you can recall happpy
 
 - JAVA
 
-![UI1]
-(https://post-phinf.pstatic.net/20150501_280/kwonsunghoho_1430443520813Jyd0K_PNG/mug_obj_201505011025212826.png?type=w1080)
+![Java](https://post-phinf.pstatic.net/20150501_280/kwonsunghoho_1430443520813Jyd0K_PNG/mug_obj_201505011025212826.png?type=w1080)
 
-- JDBC
 
+- MySQL
+
+![MySQL](https://postfiles.pstatic.net/20110524_130/jjang2guna_1306163481152AmtK2_PNG/mysql_logo.png?type=w2)
 
 1. Enter the main server
 2. Create Room
