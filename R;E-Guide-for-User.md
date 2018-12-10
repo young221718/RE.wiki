@@ -4,6 +4,8 @@ If this is your first time using R;E, you must sign up!
 
 Please press the join button. 
 
+![join](https://postfiles.pstatic.net/MjAxODEyMTBfMTUx/MDAxNTQ0NDUwMjQ0NTIw.SKcsId-9lxjwENDyActoccQjSC6GTD2Q-Ye6gvLhpdYg.VQVgVkKn6oQMAKHhKAiPDX5HeckKpTqz9jwWerhXLvIg.PNG.sg51230/join.png?type=w773)
+
 ! E-mail is also used to send notifications when a time capsule is opened !
 
 
@@ -12,6 +14,8 @@ Please press the join button.
 Enter the email and password.
 
 When user log in, determine the validiry of the email. 
+
+![login](https://postfiles.pstatic.net/MjAxODEyMTBfMTg0/MDAxNTQ0NDUwMjQ0NjY5.lL6HtH334tfaCCkZ4WY2CpXW-dXGeQZgaXCKaep4UaAg.z_fOHH-M9KNMv6-jkOqUbVuF4gys25kyo_r2UM2SzuYg.PNG.sg51230/login.png?type=w773)
 
 ## 3. Make a room
 
