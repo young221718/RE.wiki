@@ -23,13 +23,19 @@ Press the 'Room' button located in the upper right corner.
 
 Write down the name of the group, the number of people, the data when the time capsule will be held, and the security questions and answers that contain memories to distinguish group members.
 
+![make](https://postfiles.pstatic.net/MjAxODEyMTBfNTIg/MDAxNTQ0NDUwMjQ0NDU2.xXT4QMeW5bH4CN-6WfuyVqay5E9EGueL5wRoPTg3zbAg.BgUsK_b_ff0Dc0TYHzpJ6a-RXm7jpdKSFXxXoLfPBfEg.PNG.sg51230/makearoom.png?type=w773)
+
 When the above information is entered, the room is given a pin number.
 
 ## 4. Enter the room
 
 Enter the pin number given.
 
+![pin](https://postfiles.pstatic.net/MjAxODEyMTBfMTkx/MDAxNTQ0NDUwNTk5MDk2.Tch3NX7ByRpDAwzcuS0oeJAazPf1Oi3H-yf3yl3igt4g.OK7jPNHe8IjJuXHGC95tppB0-2mX9SWoR9-JMwZUEdcg.PNG.sg51230/image.png?type=w773)
+
 Enter the correct answer to the security question.
+
+![sq](https://postfiles.pstatic.net/MjAxODEyMTBfODQg/MDAxNTQ0NDUwMjQ0ODU1.1mrAnIxMKdQrjPzZfPVRr4Y3O31nOBKdbI-nYmWY0_Ag.dpGy9EdC62JRQ63cRBs4mJgkMPGTsJBdjPgPScMV5-sg.PNG.sg51230/question.png?type=w773)
 
 ## 5. Enjoy the R;E
 
@@ -40,9 +46,13 @@ Have a pleasant conversation with the members of your group.
 
 So SIMPLE!
 
+![chat](https://postfiles.pstatic.net/MjAxODEyMTBfMjIz/MDAxNTQ0NDUwMjQ0NTgw.lLgB_cPqAfdTHM0Y78H4XYbUq7VKMJVSlKyiFFme3BUg._VescDfkplt_yBRBeYisBU4Ft0TZgkuCpG1vz86O7YEg.PNG.sg51230/chat.png?type=w773)
+
 ### Save files
 
 Drag the files you want to keep in R;E and press the 'save' button.
+
+![file](https://postfiles.pstatic.net/MjAxODEyMTBfNjgg/MDAxNTQ0NDUwMjQ0NTQ2.NAuoEOdXFB359tVKuUypihKTb8sCEnuDYtblDbn7FJ4g.vtpxwEbG52Fz89tBhFCg5OAXjXxARS55420sJpjGEo4g.PNG.sg51230/filesave.png?type=w773)
 
 ! We can't go back to the past, so think carefully and close the time capsule !
 
