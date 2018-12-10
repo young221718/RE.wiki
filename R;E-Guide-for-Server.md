@@ -30,6 +30,8 @@ The server that manages the database.
 
 Import the RE_DB.sql.
 
+![sql](https://blogfiles.pstatic.net/MjAxODEyMTBfMTAw/MDAxNTQ0NDUxNDY4ODE2.A_pFz8atQyslJ2rns1rRrfUM0K5pOXU9el9pfvvfAnEg.7UXX670SSfIAcKQArrRtcIq_9G4pwQNYMIlnzE5gjIUg.PNG.sg51230/sql.PNG)
+
 Set the .jar file to buildpath in R;E.
 
 ![db](https://blogfiles.pstatic.net/MjAxODEyMTBfNzAg/MDAxNTQ0NDUxMTg5MTc1.l5XQOWftXAb3jReNCDK0tOF0Oz5N90be61PXp6CqHs8g.m8_2xP3T9kalAMk-k6SnUwBB3930dfCb68jr6VlPr6Yg.PNG.sg51230/db.PNG)
