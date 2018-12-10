@@ -26,6 +26,21 @@ RE is based on cloud services to enjoy memories anytime and anywhere.
 
 If you are far away from your loved people and through RE, you can recall happpy memories together.
 
+## Main Goal
+
+- Limitied Service
+
+  : Restrict access to cloud services that are available anytime, anywhere rather than for a period of time.
+
+- Various File Type
+
+  : Unlike the existing programs with the theme 'Type Capsule', it is possible to save various file types such as '.jpg', '.png', '.mp3', and '.txt', etc.
+
+
+- Security
+
+  : Unlike current security questions, security questions are used to express users' memories without uniformization. It also protects memories by adding pin numbers assigned to each room.
+  
 ## Key feature
 
 - Time capsule
