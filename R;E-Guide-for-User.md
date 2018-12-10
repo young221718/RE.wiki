@@ -59,3 +59,16 @@ Drag the files you want to keep in R;E and press the 'save' button.
 
 ## Please do your best until the time capsule opens^^
 
+
+## 6. Notification through mail
+
+When the set time is reached, the time capsule is opened via mail.
+
+![file](https://blogfiles.pstatic.net/MjAxODEyMTBfMTAw/MDAxNTQ0NDUxODM1NjM2.Ub3wKLa0xOQr0nV3BiNGv3uaOSrKB2EZwpkx-EHP-F4g.wtBeWnvl6JiBm3yqZybrsDXizf1pdWlovtxn6HFupncg.PNG.sg51230/m.PNG)
+
+
+## 7. Download file
+
+User can download the file to my computer.
+
+![aa](https://blogfiles.pstatic.net/MjAxODEyMTBfNTIg/MDAxNTQ0NDUxODQwOTE3.2C3m156Uk_3rLxckLByha0WlDLV4oFHG803EprCgw6cg.LlFpuxpQuwTVyUP7xCNQFwvPYaDAKXKYpp3J60nbsTAg.PNG.sg51230/file.PNG)
