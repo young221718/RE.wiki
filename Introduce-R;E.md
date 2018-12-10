@@ -55,7 +55,15 @@ If you are far away from your loved people and through RE, you can recall happpy
 
   : When the date is specified 
 
-## How to use
+## Used technology for implementation
+
+- JAVA
+
+![Java]
+(https://post-phinf.pstatic.net/20150501_280/kwonsunghoho_1430443520813Jyd0K_PNG/mug_obj_201505011025212826.png?type=w1080)
+
+- JDBC
+
 
 1. Enter the main server
 2. Create Room
